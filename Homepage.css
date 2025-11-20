@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 55px;
+    width: 100%;
+    position: fixed;
+    z-index: 1000;
+    background-color: white;
+
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: x-large;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+
+}
+
+.shortcutfunctions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+.accountinfo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-right: 15px;
+}
+
+#accountinfo {
+    color: black;
+    font-size: x-large;
+    font-weight: 900;
+}
+
+.maincontaint {
+    height: 700px;
+    background-color: white;
+    /* display: flex;
+            justify-content: center;
+            align-items: center; */
+}
+
+.inmaincontaint {
+    position: sticky;
+    top: 130px;
+    left: 870px;
+    border: 0px solid burlywood;
+    background-color: #fffdd0b8;
+    width: 35%;
+    height: 320px;
+    z-index: 100;
+    align-content: start;
+    padding: 20px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    width: 100%;
+    padding: 5px;
+}
+
+.innercard {
+    display: flex;
+    width: 70%;
+    justify-content: space-between;
+}
+
+.card1 {
+    height: 400px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid black; */
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.ourproduct {
+    height: max-content;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+.mincards {
+    margin-top: 15px;
+    height: 600px;
+    width: 80%;
+    /* border: 1px solid black; */
+    align-self: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+}
+
+.mincard {
+    height: 48%;
+    width: 20%;
+    /* border: 1px solid black; */
+    background-color: rgba(174, 172, 172, 0.34);
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.productimg {
+    height: 70%;
+    width: 80%;
+    align-self: center;
+}
+
+.info {
+    height: 30%;
+    margin-left: 5px;
+}
+
+.productname {
+    font-size: larger;
+    font-weight: 600;
+}
+
+.describe {
+    color: gray;
+    width: 100%;
+    overflow: auto;
+}
+
+.price {
+    font-weight: 700;
+}
+
+.package {
+    height: 600px;
+    width: 100%;
+    background-color: rgba(255, 228, 196, 0.456);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.left {
+    width: 30%;
+    padding-left: 50px;
+}
+
+.right {
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    padding-right: 50px;
+
+
+}
+
+.rleft {
+    width: 30%;
+    height: 600px;
+    padding-bottom:150px ;
+
+
+}
+
+.inforight {
+    display: flex;
+
+    position: sticky;
+    height: 100px;
+    width: 90%;
+    margin-top: 25PX;
+    /* background-color: white; */
+    top: 500PX;
+    justify-content: center;
+}
+
+.inforightleft {
+    background-color: hsla(0, 0%, 100%, 0.762);
+    width: 80%;
+    align-content: center;
+    text-align: center;
+}
+
+.inforrightright {
+    width: 20%;
+    height: 50%;
+    background-color: rgb(159, 115, 59);
+    align-self: flex-end;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.rright {
+    width: 50%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+}
+
+.slider-container {
+    margin-top: 30PX;
+    width: 80%;
+    /* Adjust width as needed */
+    max-width: 600px;
+    height: 500px;
+    /* Adjust height as needed */
+    overflow: hidden;
+    /* Hides images outside the viewable area */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.slider {
+    display: flex;
+    width: 400%;
+    /* 100% * number of images (4 in this case) */
+    height: 100%;
+    animation: slide 16s infinite;
+    animation-direction: alternate;
+    /* 4s per image * 4 images = 16s total animation time */
+}
+
+.slider img {
+    width: 25%;
+    /* 100% / number of images (4) */
+    height: 100%;
+    object-fit: cover;
+    /* Ensures images cover the area without distortion */
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+        /* Show image 1 */
+    }
+
+    20% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-25%);
+        /* Show image 2 */
+    }
+
+    45% {
+        transform: translateX(-25%);
+    }
+
+    50% {
+        transform: translateX(-50%);
+        /* Show image 3 */
+    }
+
+    70% {
+        transform: translateX(-50%);
+    }
+
+    75% {
+        transform: translateX(-75%);
+        /* Show image 4 */
+    }
+
+    95% {
+        transform: translateX(-75%);
+    }
+
+    100% {
+        transform: translateX(-75%);
+        /* Back to image 1 */
+    }
+}
+
+.Add {
+    height: 750px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    border-bottom: 2px solid gray;
+}
+
+.album {
+    height: 600px;
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: self-start;
+    margin-left: 55px;
+    gap: 15px;
+    overflow: hidden;
+}
+
+.footer {
+    height: 300px;
+    /* background-color: rgba(160, 153, 153, 0.323); */
+    display: flex;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.addres {
+    width: 25%;
+    height: 250px;
+
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 50px;
+
+    width: 10%;
+    height: 250px;
+}
+
+.Help {
+    display: flex;
+    flex-direction: column;
+    margin-left: 0px;
+    gap: 15px;
+    width: 10%;
+    height: 250px;
+}
+
+.newseller {
+    height: 250px;
+    width: 25%;
+    margin-left: 30px;
+}

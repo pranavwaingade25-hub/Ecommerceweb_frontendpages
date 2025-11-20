@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 55px;
+    width: 100%;
+    position: fixed;
+    z-index: 1000;
+    background-color: white;
+
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: x-large;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+
+}
+
+.shortcutfunctions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+.accountinfo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-right: 15px;
+}
+
+#accountinfo {
+    color: black;
+    font-size: x-large;
+    font-weight: 900;
+}
+
+.maincontaint {
+    height: 550px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inmaincontaint {
+    position: sticky;
+    background-color: #f3f2e460;
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+    text-align: center;
+    align-content: center;
+    padding: 20px;
+}
+
+.footer {
+    height: 300px;
+    /* background-color: rgba(160, 153, 153, 0.323); */
+    display: flex;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.addres {
+    width: 25%;
+    height: 250px;
+
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 50px;
+
+    width: 10%;
+    height: 250px;
+}
+
+.Help {
+    display: flex;
+    flex-direction: column;
+    margin-left: 0px;
+    gap: 15px;
+    width: 10%;
+    height: 250px;
+}
+
+.newseller {
+    height: 250px;
+    width: 25%;
+    margin-left: 30px;
+}
+.productquality {
+    height: 200px;
+    background-color: rgba(237, 195, 140, 0.497);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 55px;
+}
+
+.inquality {
+    height: 100px;
+    width: 24%;
+    display: flex;
+}
+.symbol {
+    width: 25%;
+    align-content: center;
+}
+
+.sinfo {
+    width: 75%;
+    font-size: 25px;
+    align-content: center;
+}
+
+.ourproduct{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    min-height: 300px;
+}
+
+
